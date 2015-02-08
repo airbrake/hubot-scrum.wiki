@@ -2,7 +2,10 @@
 
 #### Points
 Each Time you send your scrum entry in you will get 10 points!
-history and stats will always be available
+history and stats will always be available.
+
+> **Idea** What if you lost a certain amount of points (1 or 2 points), 
+if you miss a Weekday?
 
 #### Streak Bonus
 The more days in a row you fill out your scrum the better!
@@ -13,13 +16,45 @@ The more days in a row you fill out your scrum the better!
 
 Still deciding if streaks should be reset each month...
 
+> **Comment** What if we added a few constants here? 
+  
+  POINTS_EARNED_PER_STREAK = 2
+  STREAK_UNIT_LENGTH = 5 # in days
+  MAX_STREAK_LENGTH = 14 # in days
+    
 #### Points Reset each Month
 This makes things fair for new members and can prevent large gaps in points
+
+> **OMG IDEA** Since the streaks will make it really hard to 
+catch up to anyone we should have Seasons! So that each quarter
+(or some static time ranges determined as better season delimiters) 
+The winners would be announced and awarded as scrum title holder and
+all the users points would be reset?
+We could easily make it part of the scrum key, and really we could make it
+team based and still single tenant on one redis instance as: 
+
+```
+teamname-season-date: {
+  players: [
+    id: {
+      today: [],
+      yesterday: [],
+      blocked: [],
+      # Cache columns for quick calculations and easy charting should we ever want to do that ;)
+      points_season: 210,
+      points_total: 20_223,
+      current_streak_length: 6
+    }
+  ]
+}
+```
+
+Since we can easily get all the users on a team we could just make the top level key: `teamname-season-date-userid` Then we can keep the above hash in that object and calculate the values for each user independently. Thoughts?
 
 #### Overwrite Sent Entries
 So you sent the wrong input huh?
 You can overwrite the entry with something like:
 ```
-scrum ammend today "Improving Docs, @jpsilvashy PTAL airbrake-app/pulls/1133 , Deploying fix for pdf issue"
+scrum amend today "Improving Docs, @jpsilvashy PTAL airbrake-app/pulls/1133 , Deploying fix for pdf issue"
 ```
 
