@@ -18,7 +18,7 @@ Still deciding if streaks should be reset each month...
 
 > **Comment** What if we added a few constants here? 
 
-```  
+``` coffeescript
 POINTS_EARNED_PER_STREAK = 2
 STREAK_UNIT_LENGTH = 5 # in days
 MAX_STREAK_LENGTH = 14 # in days
@@ -36,7 +36,7 @@ We could easily make it part of the scrum key, and really we could make it
 team based and still single tenant on one redis instance as: 
 
 ``` coffeescript
-teamname-season-date: {
+teamname_season_date: {
   players: [
     id: {
       today: [],
@@ -51,7 +51,7 @@ teamname-season-date: {
 }
 ```
 
-Since we can easily get all the users on a team we could just make the top level key: `teamname-season-date-userid` Then we can keep the above hash in that object and calculate the values for each user independently. Thoughts?
+Since we can easily get all the users on a team we could just make the top level key: `teamname_season_date-userid` Then we can keep the above hash in that object and calculate the values for each user independently. Thoughts?
 
 #### Overwrite Sent Entries
 So you sent the wrong input huh?
