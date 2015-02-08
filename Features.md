@@ -2,7 +2,7 @@
 
 #### Points
 Each Time you send your scrum entry in you will get 10 points!
-Reset each month, history is always available ;)
+history and stats will always be available
 
 #### Streak Bonus
 The more days in a row you fill out your scrum the better!
@@ -14,7 +14,6 @@ The more days in a row you fill out your scrum the better!
 Streaks can go on forever but points are reset on the first of each month
 
 #### Points Reset each Month
-Points are rest on the first of each month.
 This makes things fair for new members and can prevent large gaps in points
 
 #### Overwrite Sent Entries
