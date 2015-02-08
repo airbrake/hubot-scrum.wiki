@@ -7,3 +7,5 @@
 - [ ] stats
 - [ ] yesterday * bring up what you entered yesterday *
 - [ ] me * Shows general info on your stats and place *
+
+*Note: Checks in above Checkboxes are hardcoded - lol*
