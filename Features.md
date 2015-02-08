@@ -17,10 +17,12 @@ The more days in a row you fill out your scrum the better!
 Still deciding if streaks should be reset each month...
 
 > **Comment** What if we added a few constants here? 
-  
-  POINTS_EARNED_PER_STREAK = 2
-  STREAK_UNIT_LENGTH = 5 # in days
-  MAX_STREAK_LENGTH = 14 # in days
+
+```  
+POINTS_EARNED_PER_STREAK = 2
+STREAK_UNIT_LENGTH = 5 # in days
+MAX_STREAK_LENGTH = 14 # in days
+```
     
 #### Points Reset each Month
 This makes things fair for new members and can prevent large gaps in points
@@ -33,7 +35,7 @@ all the users points would be reset?
 We could easily make it part of the scrum key, and really we could make it
 team based and still single tenant on one redis instance as: 
 
-```
+``` coffeescript
 teamname-season-date: {
   players: [
     id: {
