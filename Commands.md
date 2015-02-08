@@ -1,5 +1,5 @@
 #### List of commands that may be created
-- [ ] help
+- [x] help
 - [ ] start * submit your entries: today, yesterday, blockers*
 - [ ] summary * bring up the summary for today, yesterday, last_week *
 - [ ] leaderboard
