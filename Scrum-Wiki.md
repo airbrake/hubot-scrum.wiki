@@ -1,5 +1,6 @@
+This is currently a place to keep notes about this project
 ### Documents
 ##### Commands
-Keep Track of the commands you want in: [Commands](https://github.com/airbrake/hubot-scrum/wiki/Commands)
+[Commands](https://github.com/airbrake/hubot-scrum/wiki/Commands) - What Commands do you want? 
 ##### Features
-Add some features you want in: [Features](https://github.com/airbrake/hubot-scrum/wiki/Features)
+[Features](https://github.com/airbrake/hubot-scrum/wiki/Features) - What features do you want?
