@@ -11,7 +11,7 @@ The more days in a row you fill out your scrum the better!
 - 10-20 days in a row == 14 points per scrum
 - 20-30 days in a row == 16 points per scrum
 
-Streaks can go on forever but points are reset on the first of each month
+Still deciding if streaks should be reset each month...
 
 #### Points Reset each Month
 This makes things fair for new members and can prevent large gaps in points
