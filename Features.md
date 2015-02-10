@@ -7,6 +7,8 @@ history and stats will always be available.
 > **Idea** What if you lost a certain amount of points (1 or 2 points), 
 if you miss a Weekday?
 
+> ** Response** I don't want it to be negative since team members would already say stuff like "Damn I missed it!"
+
 #### Streak Bonus
 The more days in a row you fill out your scrum the better!
 - 00-05 days in a row == 10 points per scrum
@@ -16,7 +18,7 @@ The more days in a row you fill out your scrum the better!
 
 Still deciding if streaks should be reset each month...
 
-> **Comment** What if we added a few constants here? 
+###### Possible constants
 
 ``` coffeescript
 POINTS_EARNED_PER_STREAK = 2
